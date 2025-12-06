@@ -1,0 +1,298 @@
+{
+  "common": {
+    "appName": "RoleGuide",
+    "welcome": "مرحباً",
+    "loading": "جاري التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "submit": "إرسال",
+    "next": "التالي",
+    "previous": "السابق",
+    "finish": "إنهاء",
+    "search": "بحث",
+    "filter": "تصفية",
+    "apply": "تقديم",
+    "close": "إغلاق",
+    "yes": "نعم",
+    "no": "لا",
+    "optional": "اختياري",
+    "required": "مطلوب",
+    "error": "حدث خطأ",
+    "success": "تم بنجاح"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "signIn": "تسجيل الدخول إلى RoleGuide",
+    "signUp": "إنشاء حساب جديد",
+    "haveAccount": "لديك حساب بالفعل؟",
+    "noAccount": "ليس لديك حساب؟",
+    "signInHere": "سجل دخولك هنا",
+    "registerHere": "سجل هنا",
+    "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "registrationSuccess": "تم إنشاء الحساب بنجاح! يمكنك الآن تسجيل الدخول.",
+    "role": "أنا",
+    "candidate": "باحث عن عمل",
+    "employer": "صاحب عمل"
+  },
+  "validation": {
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "emailInvalid": "البريد الإلكتروني غير صحيح",
+    "passwordRequired": "كلمة المرور مطلوبة",
+    "passwordMin": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+    "passwordsMatch": "كلمات المرور غير متطابقة",
+    "firstNameRequired": "الاسم الأول مطلوب",
+    "lastNameRequired": "اسم العائلة مطلوب",
+    "professionRequired": "المهنة مطلوبة",
+    "countryRequired": "الدولة الحالية مطلوبة",
+    "companyNameRequired": "اسم الشركة مطلوب",
+    "contactPersonRequired": "اسم جهة الاتصال مطلوب",
+    "industryRequired": "المجال مطلوب",
+    "cityRequired": "المدينة مطلوبة"
+  },
+  "professions": {
+    "NURSE": "ممرض/ممرضة",
+    "PHARMACIST": "صيدلي",
+    "DOCTOR": "طبيب",
+    "TRUCK_DRIVER": "سائق شاحنة",
+    "WAREHOUSE_MANAGER": "مدير مستودع",
+    "SOFTWARE_ENGINEER": "مهندس برمجيات",
+    "OTHER": "أخرى"
+  },
+  "germanLevels": {
+    "NONE": "لا يوجد",
+    "A1": "مبتدئ (A1)",
+    "A2": "أساسي (A2)",
+    "B1": "متوسط (B1)",
+    "B2": "متوسط متقدم (B2)",
+    "C1": "متقدم (C1)",
+    "C2": "إتقان (C2)"
+  },
+  "visaPathways": {
+    "CHANCENKARTE": "بطاقة الفرص (Chancenkarte)",
+    "WORK_VISA": "تأشيرة عمل",
+    "AUSBILDUNG": "التدريب المهني (Ausbildung)",
+    "STUDENT_VISA": "تأشيرة طالب",
+    "EU_BLUE_CARD": "البطاقة الزرقاء للاتحاد الأوروبي",
+    "NOT_DECIDED": "لم أقرر بعد"
+  },
+  "assessment": {
+    "title": "تقييم مسار الهجرة",
+    "subtitle": "ساعدنا في فهم وضعك لنقدم لك خطة مخصصة",
+    "step1": "المعلومات الأساسية",
+    "step2": "المهارات واللغة",
+    "step3": "خطط الهجرة",
+    "profession": "ما هي مهنتك؟",
+    "yearsOfExperience": "سنوات الخبرة",
+    "germanLevel": "مستوى اللغة الألمانية الحالي",
+    "englishLevel": "مستوى اللغة الإنجليزية",
+    "educationLevel": "المؤهل التعليمي",
+    "currentCountry": "الدولة الحالية",
+    "currentCity": "المدينة الحالية",
+    "targetMoveDate": "التاريخ المستهدف للانتقال",
+    "budget": "الميزانية المتاحة (باليورو)",
+    "preferredCities": "المدن المفضلة في ألمانيا",
+    "germanExams": "هل أجريت أي امتحانات لغة ألمانية؟",
+    "hasJobOffer": "هل لديك عرض عمل في ألمانيا؟",
+    "educationLevels": {
+      "highSchool": "الثانوية العامة",
+      "bachelors": "بكالوريوس",
+      "masters": "ماجستير",
+      "phd": "دكتوراه",
+      "diploma": "دبلوم",
+      "vocational": "تدريب مهني"
+    }
+  },
+  "roadmap": {
+    "title": "خارطة الطريق الخاصة بك",
+    "yourPath": "مسارك إلى ألمانيا",
+    "recommendedPathway": "المسار الموصى به",
+    "estimatedTimeline": "الوقت المتوقع",
+    "estimatedCost": "التكلفة المتوقعة",
+    "readinessScore": "درجة الاستعداد",
+    "months": "شهر",
+    "currentMilestone": "المرحلة الحالية",
+    "completed": "مكتمل",
+    "inProgress": "قيد التنفيذ",
+    "notStarted": "لم يبدأ",
+    "blocked": "محظور",
+    "milestoneTypes": {
+      "LANGUAGE_EXAM": "امتحان اللغة",
+      "CREDENTIAL_EVALUATION": "تقييم المؤهلات",
+      "JOB_APPLICATION": "التقديم للوظائف",
+      "INTERVIEW": "المقابلات",
+      "VISA_APPLICATION": "طلب التأشيرة",
+      "CUSTOM": "مخصص"
+    }
+  },
+  "dashboard": {
+    "candidate": {
+      "title": "لوحة التحكم",
+      "welcome": "مرحباً، {name}",
+      "progress": "التقدم",
+      "nextSteps": "الخطوات التالية",
+      "upcomingMilestones": "المراحل القادمة",
+      "recentMatches": "الوظائف المطابقة مؤخراً",
+      "completeProfile": "أكمل ملفك الشخصي",
+      "takeAssessment": "أجرِ التقييم",
+      "viewRoadmap": "عرض خارطة الطريق",
+      "browseJobs": "تصفح الوظائف",
+      "myApplications": "طلباتي"
+    },
+    "employer": {
+      "title": "لوحة التحكم",
+      "welcome": "مرحباً، {company}",
+      "activeJobs": "الوظائف النشطة",
+      "totalApplications": "إجمالي الطلبات",
+      "newApplications": "طلبات جديدة",
+      "postNewJob": "نشر وظيفة جديدة",
+      "viewJobs": "عرض الوظائف",
+      "viewCandidates": "عرض المرشحين"
+    }
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "basicInfo": "المعلومات الأساسية",
+    "professionalInfo": "المعلومات المهنية",
+    "immigrationInfo": "معلومات الهجرة",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "phone": "رقم الهاتف",
+    "dateOfBirth": "تاريخ الميلاد",
+    "nationality": "الجنسية",
+    "updateSuccess": "تم تحديث الملف الشخصي بنجاح",
+    "updateError": "فشل تحديث الملف الشخصي"
+  },
+  "jobs": {
+    "title": "الوظائف",
+    "browseJobs": "تصفح الوظائف",
+    "jobTitle": "عنوان الوظيفة",
+    "company": "الشركة",
+    "location": "الموقع",
+    "salary": "الراتب",
+    "salaryRange": "{min} - {max} {currency}",
+    "postedDate": "تاريخ النشر",
+    "requirements": "المتطلبات",
+    "benefits": "المزايا",
+    "description": "الوصف",
+    "minGermanLevel": "الحد الأدنى للغة الألمانية",
+    "minExperience": "الحد الأدنى للخبرة",
+    "visaSponsorship": "رعاية التأشيرة",
+    "relocation": "المساعدة في الانتقال",
+    "applyNow": "تقدم الآن",
+    "applied": "تم التقديم",
+    "filterByProfession": "تصفية حسب المهنة",
+    "filterByLocation": "تصفية حسب الموقع",
+    "filterByGermanLevel": "تصفية حسب مستوى اللغة الألمانية",
+    "noJobs": "لا توجد وظائف متاحة حالياً",
+    "postJob": "نشر وظيفة",
+    "editJob": "تعديل الوظيفة",
+    "jobStatus": {
+      "DRAFT": "مسودة",
+      "ACTIVE": "نشط",
+      "CLOSED": "مغلق"
+    }
+  },
+  "applications": {
+    "title": "الطلبات",
+    "myApplications": "طلباتي",
+    "coverLetter": "رسالة التغطية",
+    "status": "الحالة",
+    "submittedDate": "تاريخ التقديم",
+    "applicationStatus": {
+      "SUBMITTED": "تم التقديم",
+      "UNDER_REVIEW": "قيد المراجعة",
+      "INTERVIEW_SCHEDULED": "تم تحديد موعد المقابلة",
+      "REJECTED": "مرفوض",
+      "ACCEPTED": "مقبول"
+    },
+    "withdraw": "سحب الطلب",
+    "viewApplication": "عرض الطلب",
+    "noApplications": "لم تقدم أي طلبات بعد"
+  },
+  "landing": {
+    "hero": {
+      "title": "مسارك إلى مستقبل مهني في ألمانيا",
+      "subtitle": "نساعد المهنيين الطبيين والممرضين والصيادلة من العالم العربي على الهجرة إلى ألمانيا والحصول على وظائف",
+      "ctaCandidate": "ابدأ التقييم",
+      "ctaEmployer": "انشر وظيفة"
+    },
+    "howItWorks": {
+      "title": "كيف يعمل",
+      "candidates": {
+        "title": "للباحثين عن عمل",
+        "step1": {
+          "title": "1. أكمل التقييم",
+          "description": "أجب على أسئلة قصيرة حول خلفيتك ومهاراتك"
+        },
+        "step2": {
+          "title": "2. احصل على خارطة طريق مخصصة",
+          "description": "خطة خطوة بخطوة مصممة خصيصاً لك"
+        },
+        "step3": {
+          "title": "3. تقدم للوظائف",
+          "description": "تصفح وتقدم لفرص العمل المطابقة"
+        }
+      },
+      "employers": {
+        "title": "لأصحاب العمل",
+        "step1": {
+          "title": "1. انشر وظائفك",
+          "description": "أنشئ إعلانات وظائف مفصلة"
+        },
+        "step2": {
+          "title": "2. استقبل طلبات من مرشحين مؤهلين",
+          "description": "الوصول إلى المواهب الدولية المؤهلة مسبقاً"
+        },
+        "step3": {
+          "title": "3. وظف بثقة",
+          "description": "نحن نساعد في عملية الهجرة"
+        }
+      }
+    },
+    "stats": {
+      "candidates": "500+ مرشح",
+      "employers": "50+ صاحب عمل",
+      "jobs": "200+ وظيفة",
+      "success": "معدل نجاح 85%"
+    },
+    "features": {
+      "title": "المميزات",
+      "assessment": {
+        "title": "تقييم شخصي",
+        "description": "احصل على توصيات مخصصة بناءً على ملفك الشخصي"
+      },
+      "roadmap": {
+        "title": "خارطة طريق واضحة",
+        "description": "خطة خطوة بخطوة لرحلة الهجرة الخاصة بك"
+      },
+      "jobs": {
+        "title": "وظائف مطابقة",
+        "description": "اعثر على وظائف تطابق مهاراتك ومؤهلاتك"
+      },
+      "support": {
+        "title": "دعم شامل",
+        "description": "إرشادات خلال عملية الهجرة بأكملها"
+      }
+    }
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "dashboard": "لوحة التحكم",
+    "profile": "الملف الشخصي",
+    "assessment": "التقييم",
+    "roadmap": "خارطة الطريق",
+    "jobs": "الوظائف",
+    "applications": "الطلبات",
+    "candidates": "المرشحون",
+    "myJobs": "وظائفي",
+    "howItWorks": "كيف يعمل"
+  }
+}

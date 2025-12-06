@@ -1,0 +1,298 @@
+{
+  "common": {
+    "appName": "RoleGuide",
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "next": "Next",
+    "previous": "Previous",
+    "finish": "Finish",
+    "search": "Search",
+    "filter": "Filter",
+    "apply": "Apply",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "optional": "Optional",
+    "required": "Required",
+    "error": "Error occurred",
+    "success": "Success"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "signIn": "Sign in to RoleGuide",
+    "signUp": "Create a new account",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "signInHere": "Sign in here",
+    "registerHere": "Register here",
+    "invalidCredentials": "Invalid email or password",
+    "registrationSuccess": "Account created successfully! You can now sign in.",
+    "role": "I am a",
+    "candidate": "Job Seeker",
+    "employer": "Employer"
+  },
+  "validation": {
+    "emailRequired": "Email is required",
+    "emailInvalid": "Email is invalid",
+    "passwordRequired": "Password is required",
+    "passwordMin": "Password must be at least 8 characters",
+    "passwordsMatch": "Passwords do not match",
+    "firstNameRequired": "First name is required",
+    "lastNameRequired": "Last name is required",
+    "professionRequired": "Profession is required",
+    "countryRequired": "Current country is required",
+    "companyNameRequired": "Company name is required",
+    "contactPersonRequired": "Contact person is required",
+    "industryRequired": "Industry is required",
+    "cityRequired": "City is required"
+  },
+  "professions": {
+    "NURSE": "Nurse",
+    "PHARMACIST": "Pharmacist",
+    "DOCTOR": "Doctor",
+    "TRUCK_DRIVER": "Truck Driver",
+    "WAREHOUSE_MANAGER": "Warehouse Manager",
+    "SOFTWARE_ENGINEER": "Software Engineer",
+    "OTHER": "Other"
+  },
+  "germanLevels": {
+    "NONE": "None",
+    "A1": "Beginner (A1)",
+    "A2": "Elementary (A2)",
+    "B1": "Intermediate (B1)",
+    "B2": "Upper Intermediate (B2)",
+    "C1": "Advanced (C1)",
+    "C2": "Proficient (C2)"
+  },
+  "visaPathways": {
+    "CHANCENKARTE": "Opportunity Card (Chancenkarte)",
+    "WORK_VISA": "Work Visa",
+    "AUSBILDUNG": "Vocational Training (Ausbildung)",
+    "STUDENT_VISA": "Student Visa",
+    "EU_BLUE_CARD": "EU Blue Card",
+    "NOT_DECIDED": "Not Decided Yet"
+  },
+  "assessment": {
+    "title": "Immigration Pathway Assessment",
+    "subtitle": "Help us understand your situation to provide a personalized plan",
+    "step1": "Basic Information",
+    "step2": "Skills & Language",
+    "step3": "Immigration Plans",
+    "profession": "What is your profession?",
+    "yearsOfExperience": "Years of Experience",
+    "germanLevel": "Current German Level",
+    "englishLevel": "English Level",
+    "educationLevel": "Education Level",
+    "currentCountry": "Current Country",
+    "currentCity": "Current City",
+    "targetMoveDate": "Target Move Date",
+    "budget": "Available Budget (in EUR)",
+    "preferredCities": "Preferred Cities in Germany",
+    "germanExams": "Have you taken any German exams?",
+    "hasJobOffer": "Do you have a job offer in Germany?",
+    "educationLevels": {
+      "highSchool": "High School",
+      "bachelors": "Bachelor's Degree",
+      "masters": "Master's Degree",
+      "phd": "PhD",
+      "diploma": "Diploma",
+      "vocational": "Vocational Training"
+    }
+  },
+  "roadmap": {
+    "title": "Your Roadmap",
+    "yourPath": "Your Path to Germany",
+    "recommendedPathway": "Recommended Pathway",
+    "estimatedTimeline": "Estimated Timeline",
+    "estimatedCost": "Estimated Cost",
+    "readinessScore": "Readiness Score",
+    "months": "months",
+    "currentMilestone": "Current Milestone",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "notStarted": "Not Started",
+    "blocked": "Blocked",
+    "milestoneTypes": {
+      "LANGUAGE_EXAM": "Language Exam",
+      "CREDENTIAL_EVALUATION": "Credential Evaluation",
+      "JOB_APPLICATION": "Job Applications",
+      "INTERVIEW": "Interviews",
+      "VISA_APPLICATION": "Visa Application",
+      "CUSTOM": "Custom"
+    }
+  },
+  "dashboard": {
+    "candidate": {
+      "title": "Dashboard",
+      "welcome": "Welcome, {name}",
+      "progress": "Progress",
+      "nextSteps": "Next Steps",
+      "upcomingMilestones": "Upcoming Milestones",
+      "recentMatches": "Recent Job Matches",
+      "completeProfile": "Complete Profile",
+      "takeAssessment": "Take Assessment",
+      "viewRoadmap": "View Roadmap",
+      "browseJobs": "Browse Jobs",
+      "myApplications": "My Applications"
+    },
+    "employer": {
+      "title": "Dashboard",
+      "welcome": "Welcome, {company}",
+      "activeJobs": "Active Jobs",
+      "totalApplications": "Total Applications",
+      "newApplications": "New Applications",
+      "postNewJob": "Post New Job",
+      "viewJobs": "View Jobs",
+      "viewCandidates": "View Candidates"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "basicInfo": "Basic Information",
+    "professionalInfo": "Professional Information",
+    "immigrationInfo": "Immigration Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone Number",
+    "dateOfBirth": "Date of Birth",
+    "nationality": "Nationality",
+    "updateSuccess": "Profile updated successfully",
+    "updateError": "Failed to update profile"
+  },
+  "jobs": {
+    "title": "Jobs",
+    "browseJobs": "Browse Jobs",
+    "jobTitle": "Job Title",
+    "company": "Company",
+    "location": "Location",
+    "salary": "Salary",
+    "salaryRange": "{min} - {max} {currency}",
+    "postedDate": "Posted Date",
+    "requirements": "Requirements",
+    "benefits": "Benefits",
+    "description": "Description",
+    "minGermanLevel": "Minimum German Level",
+    "minExperience": "Minimum Experience",
+    "visaSponsorship": "Visa Sponsorship",
+    "relocation": "Relocation Assistance",
+    "applyNow": "Apply Now",
+    "applied": "Applied",
+    "filterByProfession": "Filter by Profession",
+    "filterByLocation": "Filter by Location",
+    "filterByGermanLevel": "Filter by German Level",
+    "noJobs": "No jobs available at the moment",
+    "postJob": "Post Job",
+    "editJob": "Edit Job",
+    "jobStatus": {
+      "DRAFT": "Draft",
+      "ACTIVE": "Active",
+      "CLOSED": "Closed"
+    }
+  },
+  "applications": {
+    "title": "Applications",
+    "myApplications": "My Applications",
+    "coverLetter": "Cover Letter",
+    "status": "Status",
+    "submittedDate": "Submitted Date",
+    "applicationStatus": {
+      "SUBMITTED": "Submitted",
+      "UNDER_REVIEW": "Under Review",
+      "INTERVIEW_SCHEDULED": "Interview Scheduled",
+      "REJECTED": "Rejected",
+      "ACCEPTED": "Accepted"
+    },
+    "withdraw": "Withdraw Application",
+    "viewApplication": "View Application",
+    "noApplications": "You haven't submitted any applications yet"
+  },
+  "landing": {
+    "hero": {
+      "title": "Your Path to a Career in Germany",
+      "subtitle": "We help medical professionals, nurses, and pharmacists from the Arab world immigrate to Germany and find jobs",
+      "ctaCandidate": "Start Assessment",
+      "ctaEmployer": "Post a Job"
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "candidates": {
+        "title": "For Job Seekers",
+        "step1": {
+          "title": "1. Complete Assessment",
+          "description": "Answer short questions about your background and skills"
+        },
+        "step2": {
+          "title": "2. Get Personalized Roadmap",
+          "description": "A step-by-step plan tailored to you"
+        },
+        "step3": {
+          "title": "3. Apply to Jobs",
+          "description": "Browse and apply to matching job opportunities"
+        }
+      },
+      "employers": {
+        "title": "For Employers",
+        "step1": {
+          "title": "1. Post Your Jobs",
+          "description": "Create detailed job postings"
+        },
+        "step2": {
+          "title": "2. Receive Applications from Qualified Candidates",
+          "description": "Access to pre-qualified international talent"
+        },
+        "step3": {
+          "title": "3. Hire with Confidence",
+          "description": "We help with the immigration process"
+        }
+      }
+    },
+    "stats": {
+      "candidates": "500+ Candidates",
+      "employers": "50+ Employers",
+      "jobs": "200+ Jobs",
+      "success": "85% Success Rate"
+    },
+    "features": {
+      "title": "Features",
+      "assessment": {
+        "title": "Personal Assessment",
+        "description": "Get customized recommendations based on your profile"
+      },
+      "roadmap": {
+        "title": "Clear Roadmap",
+        "description": "Step-by-step plan for your immigration journey"
+      },
+      "jobs": {
+        "title": "Matching Jobs",
+        "description": "Find jobs that match your skills and qualifications"
+      },
+      "support": {
+        "title": "Comprehensive Support",
+        "description": "Guidance throughout the entire immigration process"
+      }
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "assessment": "Assessment",
+    "roadmap": "Roadmap",
+    "jobs": "Jobs",
+    "applications": "Applications",
+    "candidates": "Candidates",
+    "myJobs": "My Jobs",
+    "howItWorks": "How It Works"
+  }
+}

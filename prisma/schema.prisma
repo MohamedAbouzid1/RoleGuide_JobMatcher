@@ -1,0 +1,275 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  CANDIDATE
+  EMPLOYER
+  ADMIN
+}
+
+enum UserStatus {
+  ACTIVE
+  PENDING_VERIFICATION
+  SUSPENDED
+}
+
+model User {
+  id                String      @id @default(cuid())
+  email             String      @unique
+  emailVerified     DateTime?
+  hashedPassword    String
+  role              UserRole
+  status            UserStatus  @default(PENDING_VERIFICATION)
+  preferredLanguage String      @default("ar")
+
+  candidateProfile  CandidateProfile?
+  employerProfile   EmployerProfile?
+
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+
+  @@index([email])
+}
+
+enum Profession {
+  NURSE
+  PHARMACIST
+  DOCTOR
+  TRUCK_DRIVER
+  WAREHOUSE_MANAGER
+  SOFTWARE_ENGINEER
+  OTHER
+}
+
+enum GermanLevel {
+  NONE
+  A1
+  A2
+  B1
+  B2
+  C1
+  C2
+}
+
+enum VisaPathway {
+  CHANCENKARTE
+  WORK_VISA
+  AUSBILDUNG
+  STUDENT_VISA
+  EU_BLUE_CARD
+  NOT_DECIDED
+}
+
+model CandidateProfile {
+  id                    String          @id @default(cuid())
+  userId                String          @unique
+  user                  User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  firstName             String
+  lastName              String
+  phone                 String?
+  dateOfBirth           DateTime?
+  nationality           String?
+  currentCountry        String
+  currentCity           String?
+
+  profession            Profession
+  yearsOfExperience     Int?
+  germanLevel           GermanLevel     @default(NONE)
+  englishLevel          String?
+  educationLevel        String?
+
+  visaPathway           VisaPathway     @default(NOT_DECIDED)
+  targetMoveDate        DateTime?
+  budget                Int?
+  preferredCities       String[]
+
+  profileComplete       Boolean         @default(false)
+  readyForMatching      Boolean         @default(false)
+
+  assessments           Assessment[]
+  roadmap               Roadmap?
+  applications          Application[]
+  progress              Progress[]
+
+  createdAt             DateTime        @default(now())
+  updatedAt             DateTime        @updatedAt
+
+  @@index([profession, germanLevel, readyForMatching])
+}
+
+model EmployerProfile {
+  id                    String          @id @default(cuid())
+  userId                String          @unique
+  user                  User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  companyName           String
+  companySize           String?
+  industry              String
+  website               String?
+
+  contactPerson         String
+  contactEmail          String
+  contactPhone          String?
+
+  city                  String
+  state                 String?
+  country               String          @default("Germany")
+
+  verified              Boolean         @default(false)
+
+  jobs                  Job[]
+
+  createdAt             DateTime        @default(now())
+  updatedAt             DateTime        @updatedAt
+}
+
+enum JobStatus {
+  DRAFT
+  ACTIVE
+  CLOSED
+}
+
+model Job {
+  id                    String          @id @default(cuid())
+  employerId            String
+  employer              EmployerProfile @relation(fields: [employerId], references: [id], onDelete: Cascade)
+
+  title                 String
+  profession            Profession
+  description           String          @db.Text
+  requirements          String          @db.Text
+  benefits              String?         @db.Text
+
+  minGermanLevel        GermanLevel
+  minExperience         Int?
+
+  salaryMin             Int?
+  salaryMax             Int?
+  currency              String          @default("EUR")
+
+  city                  String
+  state                 String?
+
+  offersVisaSponsorship Boolean         @default(true)
+  offersRelocation      Boolean         @default(false)
+
+  status                JobStatus       @default(DRAFT)
+  postedAt              DateTime?
+
+  applications          Application[]
+
+  createdAt             DateTime        @default(now())
+  updatedAt             DateTime        @updatedAt
+
+  @@index([profession, minGermanLevel, status])
+  @@index([employerId])
+}
+
+enum ApplicationStatus {
+  SUBMITTED
+  UNDER_REVIEW
+  INTERVIEW_SCHEDULED
+  REJECTED
+  ACCEPTED
+}
+
+model Application {
+  id                    String              @id @default(cuid())
+  jobId                 String
+  job                   Job                 @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  candidateId           String
+  candidate             CandidateProfile    @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+
+  coverLetter           String?             @db.Text
+  status                ApplicationStatus   @default(SUBMITTED)
+
+  submittedAt           DateTime            @default(now())
+  reviewedAt            DateTime?
+
+  employerNotes         String?             @db.Text
+
+  createdAt             DateTime            @default(now())
+  updatedAt             DateTime            @updatedAt
+
+  @@unique([jobId, candidateId])
+  @@index([candidateId])
+  @@index([status])
+}
+
+model Assessment {
+  id                    String              @id @default(cuid())
+  candidateId           String
+  candidate             CandidateProfile    @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+
+  responses             Json
+
+  recommendedPathway    VisaPathway?
+  estimatedTimeline     Int?
+  estimatedCost         Int?
+  readinessScore        Int?
+
+  completedAt           DateTime            @default(now())
+
+  @@index([candidateId])
+}
+
+model Roadmap {
+  id                    String              @id @default(cuid())
+  candidateId           String              @unique
+  candidate             CandidateProfile    @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+
+  milestones            Json
+
+  startDate             DateTime            @default(now())
+  estimatedEndDate      DateTime?
+
+  currentMilestone      Int                 @default(0)
+  percentComplete       Int                 @default(0)
+
+  createdAt             DateTime            @default(now())
+  updatedAt             DateTime            @updatedAt
+}
+
+enum MilestoneType {
+  LANGUAGE_EXAM
+  CREDENTIAL_EVALUATION
+  JOB_APPLICATION
+  INTERVIEW
+  VISA_APPLICATION
+  CUSTOM
+}
+
+enum MilestoneStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  BLOCKED
+}
+
+model Progress {
+  id                    String              @id @default(cuid())
+  candidateId           String
+  candidate             CandidateProfile    @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+
+  type                  MilestoneType
+  title                 String
+  description           String?
+  status                MilestoneStatus     @default(NOT_STARTED)
+
+  dueDate               DateTime?
+  completedAt           DateTime?
+
+  metadata              Json?
+
+  createdAt             DateTime            @default(now())
+  updatedAt             DateTime            @updatedAt
+
+  @@index([candidateId, status])
+}
